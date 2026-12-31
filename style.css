@@ -1,15 +1,15 @@
 /* Sunboat Games. The pages share one layout. Each game brings its own colours and lettering. */
-@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url("fonts/alegreya-sans-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url("fonts/alegreya-sans-latin-700-normal.woff2") format("woff2")}
-@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url("fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2")}
-@font-face{font-family:"Josefin Sans";font-weight:400;font-display:swap;src:url("fonts/josefin-sans-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Josefin Sans";font-weight:700;font-display:swap;src:url("fonts/josefin-sans-latin-700-normal.woff2") format("woff2")}
-@font-face{font-family:"Grenze Gotisch";font-weight:600;font-display:swap;src:url("fonts/grenze-gotisch-latin-600-normal.woff2") format("woff2")}
-@font-face{font-family:"Grenze";font-weight:400;font-display:swap;src:url("fonts/grenze-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Grenze";font-weight:700;font-display:swap;src:url("fonts/grenze-latin-600-normal.woff2") format("woff2")}
-@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url("fonts/marcellus-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url("fonts/source-sans-3-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Source Sans 3";font-weight:700;font-display:swap;src:url("fonts/source-sans-3-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url("alegreya-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url("alegreya-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url("cormorant-garamond-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Josefin Sans";font-weight:400;font-display:swap;src:url("josefin-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Josefin Sans";font-weight:700;font-display:swap;src:url("josefin-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"UnifrakturCook";font-weight:700;font-display:swap;src:url("unifrakturcook-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Grenze";font-weight:400;font-display:swap;src:url("grenze-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Grenze";font-weight:700;font-display:swap;src:url("grenze-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url("marcellus-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url("source-sans-3-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:700;font-display:swap;src:url("source-sans-3-latin-700-normal.woff2") format("woff2")}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;--ground:#1f4b78;--out:#fbeed2;--sheet:#f3e2bd;--ink:#3f1a10;--soft:#6b4430;--line:#d3ac6b;--accent:#1f4b78;--on:#fff;--buy:#a9331b;--h:#a9331b;--head:"Cormorant Garamond",Georgia,serif;--text:"Alegreya Sans",system-ui,sans-serif;background:var(--ground);color:var(--ink);font:19px/1.55 var(--text);overflow-x:clip}
@@ -51,7 +51,7 @@ table{border-collapse:collapse;width:100%;margin-top:18px;font-size:18px}th,td{t
 .hero::after,.foot::before{content:"";display:block;height:64px;background:#2f6ea6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='42'%3E%3Cpath d='M-10 6L0 14l20-10 20 10 10-8M-10 26L0 34l20-10 20 10 10-8' fill='none' stroke='%23f2e6cb' stroke-width='3'/%3E%3C/svg%3E") 0 11px/40px 42px;border-block:4px solid #3f1a10}
 .home .duo{align-items:center}.home .b-about .duo{align-items:start}.home .shot img{width:100%;border-radius:4px}
 .b-senet .duo{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
-.b-count{--sheet:#0b0a0f;--ink:#f6f1e6;--soft:#bdb7ae;--accent:#e3142f;--h:#f6f1e6;--head:"Grenze Gotisch",Georgia,serif;--text:Grenze,Georgia,serif;color:var(--ink);font-family:var(--text)}.b-count h2{font-weight:600;font-size:clamp(44px,5vw,66px)}.b-count .tag{background:#e3142f;color:#fff}
+.b-count{--sheet:#0b0a0f;--ink:#f6f1e6;--soft:#bdb7ae;--accent:#e3142f;--h:#f6f1e6;--head:UnifrakturCook,Georgia,serif;--text:Grenze,Georgia,serif;color:var(--ink);font-family:var(--text)}.b-count h2{font-weight:600;font-size:clamp(44px,5vw,66px)}.b-count .tag{background:#e3142f;color:#fff}
 .b-count .duo{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.b-count .shot{order:2}
 .home .b-nile{--sheet:#17395e;--ink:#fbf0d6;--soft:#d6cba9;--accent:#fbf0d6;--on:#17395e;--h:#fbf0d6;--head:Marcellus,Georgia,serif;--text:"Source Sans 3",system-ui,sans-serif;color:var(--ink);font-family:var(--text);padding-top:0}.b-nile h2{font-weight:400;font-size:clamp(38px,4.8vw,62px)}
 .wide img,.river>img,.run>img{width:100%;height:clamp(300px,50vw,720px);object-fit:cover}.low{display:grid;grid-template-columns:1fr 1.25fr;gap:20px clamp(24px,5vw,80px);padding-top:clamp(28px,3.4vw,50px)}.low .first{margin-top:0}
@@ -67,7 +67,7 @@ table{border-collapse:collapse;width:100%;margin-top:18px;font-size:18px}th,td{t
 .vs td+td,.vs th[scope=col]+th{background:#f3e2bd}.vs td+td,.vs th+td{padding-left:14px}.vs th[scope=col]{padding-left:14px;color:var(--ink)}
 
 /* the count */
-.count{--ground:#e3142f;--out:#fff;--sheet:#0b0a0f;--ink:#f6f1e6;--soft:#bdb7ae;--line:#3c3846;--accent:#e3142f;--on:#fff;--h:#f6f1e6;--head:"Grenze Gotisch",Georgia,serif;--text:Grenze,Georgia,serif;font-size:20px}.count h1{font-size:clamp(64px,8.4vw,118px)}.count h2{font-size:clamp(38px,4.2vw,56px)}
+.count{--ground:#e3142f;--out:#fff;--sheet:#0b0a0f;--ink:#f6f1e6;--soft:#bdb7ae;--line:#3c3846;--accent:#e3142f;--on:#fff;--h:#f6f1e6;--head:UnifrakturCook,Georgia,serif;--text:Grenze,Georgia,serif;font-size:20px}.count h1{font-size:clamp(64px,8.4vw,118px)}.count h2{font-size:clamp(38px,4.2vw,56px)}
 .moonrise{overflow:hidden}.moonrise img{width:100%;min-width:760px;position:relative;left:50%;translate:-50% 0;max-width:none}
 .big{font:400 clamp(50px,7vw,92px)/1 var(--head);margin:0}
 .run{background:#e3142f;color:#fff}.run .wrap{padding-block:clamp(30px,3.6vw,54px);display:grid;grid-template-columns:1fr 1.35fr;gap:14px 60px;align-items:start}.run h2{color:#fff}.run .first{margin:0}.run>img{height:auto}
@@ -76,6 +76,8 @@ table{border-collapse:collapse;width:100%;margin-top:18px;font-size:18px}th,td{t
 .opening .duo{grid-template-columns:minmax(0,.92fr) minmax(0,1fr);align-items:center}.opening img{width:100%}.band.opening{padding-top:clamp(24px,3vw,44px)}
 .wardrobe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:28px}.wardrobe img{width:100%}.wardrobe figcaption{font:600 clamp(20px,2.2vw,30px)/1.2 var(--head);color:var(--ink)}
 video{display:block;width:100%;height:auto;aspect-ratio:16/9;margin-top:26px;background:#000;border-radius:4px}.count .vs td+td,.count .vs th[scope=col]+th{background:#1b1922}
+
+.count h1,.count h2,.count .moves h3,.count .wardrobe figcaption,.b-count h2{font-weight:700}
 
 /* gift of the nile */
 .nile{--ground:#17395e;--out:#fbf0d6;--sheet:#fbf3df;--ink:#2e1c0e;--soft:#65482c;--line:#d2bb8b;--accent:#1d4290;--h:#9b2a1a;--head:Marcellus,Georgia,serif;--text:"Source Sans 3",system-ui,sans-serif}.nile h1,.nile h2,.nile .rule h3{font-weight:400}

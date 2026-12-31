@@ -2,7 +2,7 @@
 const links = {
   senetDemo: "https://sunboatgames.itch.io/place-of-truth-senet",            // the free browser demo
   senetFull: "https://sunboatgames.itch.io/place-of-truth-senet/purchase",   // the full game
-  countTrial: "https://sunboatgames.itch.io",                                // the free trial of The Count: put its own page here
+  countTrial: "https://sunboatgames.itch.io/the-count",                      // the free trial of The Count
 };
 for (const button of document.querySelectorAll("[data-link]")) {
   button.href = links[button.dataset.link];

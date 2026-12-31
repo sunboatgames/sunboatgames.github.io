@@ -1,15 +1,15 @@
 /* Sunboat Games. The pages share one layout. Each game brings its own colours and lettering. */
-@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url("alegreya-sans-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url("alegreya-sans-latin-700-normal.woff2") format("woff2")}
-@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url("cormorant-garamond-latin-600-normal.woff2") format("woff2")}
-@font-face{font-family:"Josefin Sans";font-weight:400;font-display:swap;src:url("josefin-sans-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Josefin Sans";font-weight:700;font-display:swap;src:url("josefin-sans-latin-700-normal.woff2") format("woff2")}
-@font-face{font-family:"UnifrakturCook";font-weight:700;font-display:swap;src:url("unifrakturcook-latin-700-normal.woff2") format("woff2")}
-@font-face{font-family:"Grenze";font-weight:400;font-display:swap;src:url("grenze-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Grenze";font-weight:700;font-display:swap;src:url("grenze-latin-600-normal.woff2") format("woff2")}
-@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url("marcellus-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url("source-sans-3-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Source Sans 3";font-weight:700;font-display:swap;src:url("source-sans-3-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url("../fonts/alegreya-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url("../fonts/alegreya-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Josefin Sans";font-weight:400;font-display:swap;src:url("../fonts/josefin-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Josefin Sans";font-weight:700;font-display:swap;src:url("../fonts/josefin-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"UnifrakturCook";font-weight:700;font-display:swap;src:url("../fonts/unifrakturcook-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Grenze";font-weight:400;font-display:swap;src:url("../fonts/grenze-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Grenze";font-weight:700;font-display:swap;src:url("../fonts/grenze-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url("../fonts/marcellus-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url("../fonts/source-sans-3-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:700;font-display:swap;src:url("../fonts/source-sans-3-latin-700-normal.woff2") format("woff2")}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;--ground:#1f4b78;--out:#fbeed2;--sheet:#f3e2bd;--ink:#3f1a10;--soft:#6b4430;--line:#d3ac6b;--accent:#1f4b78;--on:#fff;--buy:#a9331b;--h:#a9331b;--head:"Cormorant Garamond",Georgia,serif;--text:"Alegreya Sans",system-ui,sans-serif;background:var(--ground);color:var(--ink);font:19px/1.55 var(--text);overflow-x:clip}
@@ -75,7 +75,7 @@ table{border-collapse:collapse;width:100%;margin-top:18px;font-size:18px}th,td{t
 
 .opening .duo{grid-template-columns:minmax(0,.92fr) minmax(0,1fr);align-items:center}.opening img{width:100%}.band.opening{padding-top:clamp(24px,3vw,44px)}
 .wardrobe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:28px}.wardrobe img{width:100%}.wardrobe figcaption{font:600 clamp(20px,2.2vw,30px)/1.2 var(--head);color:var(--ink)}
-video{display:block;width:100%;height:auto;aspect-ratio:16/9;margin-top:26px;background:#000;border-radius:4px}.count .vs td+td,.count .vs th[scope=col]+th{background:#1b1922}
+video{display:block;width:min(100%,900px,calc(78vh*16/9));height:auto;aspect-ratio:16/9;margin-top:26px;background:#000;border-radius:4px}.count .vs td+td,.count .vs th[scope=col]+th{background:#1b1922}
 
 .count h1,.count h2,.count .moves h3,.count .wardrobe figcaption,.b-count h2{font-weight:700}
 

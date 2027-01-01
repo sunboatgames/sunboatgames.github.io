@@ -96,3 +96,32 @@ blockquote{margin:0;padding:4px 0 4px 30px;border-left:3px solid var(--h);font-s
 
 @media(max-width:820px){body{font-size:18px}.duo,.moves,.rule,.rule.flip,.bar,.low,.river .wrap,.run .wrap,.hero .wrap,.b-senet .duo,.b-count .duo,.opening .duo{grid-template-columns:minmax(0,1fr)}.rule{gap:16px}.rule.flip>img,.b-count .shot{order:0}.houses,.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}.houses b{font-size:20px}.hero .wrap>div{padding-bottom:6px}.top nav{gap:0 20px}.moonrise img{min-width:620px}}
 @media(max-width:560px){.pair,.four{grid-template-columns:minmax(0,1fr)}.vs{min-width:470px;font-size:17px}.wardrobe{gap:10px}.count .vs{min-width:0}.count .vs td+td,.count .vs th{padding-right:8px}.btn{padding-inline:20px}}
+
+/* dev log of Gift of the Nile */
+.notes .topics{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:30px 0 8px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nile .notes .topics h3{font-family:var(--head);font-size:20px;font-weight:400;margin:0 0 8px}
+.notes .topics ul{list-style:none;margin:0;padding:0}
+.notes .topics a{display:inline-block;padding:5px 0;color:inherit}
+.note-entry{display:grid;grid-template-columns:150px minmax(0,720px);gap:16px 40px;padding:56px 0 8px;scroll-margin-top:16px}
+.note-entry .kind{margin:10px 0 0;opacity:.75}
+.nile .note-entry h3{font-family:var(--head);color:var(--h);font-size:clamp(28px,3.2vw,40px);line-height:1.15;font-weight:400;margin:0 0 14px}
+.note-entry h4{font-family:var(--head);font-size:22px;font-weight:400;margin:30px 0 6px}
+.note-entry p{max-width:66ch}
+.note-entry .lead{font-size:1.12em}
+.note-entry figure{margin:24px 0 6px}
+.note-entry figure img,.note-entry svg{display:block;width:100%;height:auto;border-radius:4px}
+.note-entry .drawn svg{background:#ead3a0}
+.note-entry figcaption{margin-top:8px;font-size:.9em;opacity:.8}
+.note-entry table{margin:12px 0 14px;max-width:520px}
+.note-entry caption{text-align:left;padding-bottom:8px;font-size:.95em}
+.note-entry td,.note-entry thead th:not(:first-child){text-align:right}
+.note-entry .back{margin-top:26px;font-size:.95em}
+.note-entry .back a{color:inherit}
+@media(max-width:760px){.notes .topics{grid-template-columns:1fr;gap:16px}.note-entry{grid-template-columns:minmax(0,1fr);gap:6px;padding-top:44px}}
+.nile .river .btn.line{background:none;border-color:#fbf0d6;color:#fbf0d6}
+.nile .river .go{display:flex;flex-wrap:wrap;gap:12px}
+.notes .made{margin-top:44px;max-width:910px}
+.nile .notes .made h3{font-family:var(--head);color:var(--h);font-size:clamp(26px,3vw,36px);font-weight:400;margin:0 0 10px}
+.made dl{margin:18px 0 0}.made dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 40px;padding:16px 0;border-top:1px solid var(--line)}
+.made dt{font-weight:700}.made dd{margin:0;max-width:66ch}
+@media(max-width:760px){.made dl div{grid-template-columns:minmax(0,1fr)}}
